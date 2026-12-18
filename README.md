@@ -3,13 +3,13 @@
 > **One tested GitHub repo or AI tool a day** for developers & data scientists — tested, not just listed.
 > Follow along on Facebook: **[Repo Radar](https://www.facebook.com/RepoRadarDaily)**
 
-A selective, hand-curated list of **267 open-source repositories** worth your time: AI agents, coding tools, LLM apps, data science, and the learning resources that actually hold up. Every entry was cross-checked for stars and recent activity (December 2026), and the list is deliberately picky — no deepfake tools, no pentesting kits, no piracy, no dead repos.
+A selective, hand-curated list of **268 open-source repositories** worth your time: AI agents, coding tools, LLM apps, data science, and the learning resources that actually hold up. Every entry was cross-checked for stars and recent activity (December 2026), and the list is deliberately picky — no deepfake tools, no pentesting kits, no piracy, no dead repos.
 
 ⭐ **Star this repo** so you don't lose it, and follow [Repo Radar on Facebook](https://www.facebook.com/RepoRadarDaily) for the daily tested pick with an honest verdict: what works, what doesn't, and who it's for.
 
 ## Contents
 
-- [AI Agents & Automation](#ai-agents--automation) (46)
+- [AI Agents & Automation](#ai-agents--automation) (47)
 - [Coding Agents & Skills](#coding-agents--skills) (57)
 - [LLM Apps & Chat](#llm-apps--chat) (6)
 - [Models, Inference & ML](#models-inference--ml) (14)
@@ -69,6 +69,7 @@ Star counts are a snapshot from December 2026 and will drift — treat them as a
 - [cloudflare/agentic-inbox](https://github.com/cloudflare/agentic-inbox) ⭐ 9,116 — A self-hosted email client with an AI agent, running entirely on Cloudflare Workers
 - [google-research/paper-orchestra](https://github.com/google-research/paper-orchestra) ⭐ 7,823 — PaperOrchestra is a multi-agent framework for automated AI research paper writing
 - [n8n-io/nod](https://github.com/n8n-io/nod) ⭐ 7,696 — Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts.…
+- [Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas) ⭐ 6,633 — MIT-licensed desktop workspace that coordinates specialist AI agents across project tasks, files, and scheduled workflows on macOS and Windows.
 - [sentient-agi/ROMA](https://github.com/sentient-agi/ROMA) ⭐ 5,198 — Recursive-Open-Meta-Agent v0.1 (Beta). A meta-agent framework to build high-performance multi-agent systems
 - [jmiao24/Paper2Agent](https://github.com/jmiao24/Paper2Agent) ⭐ 4,214 — Paper2Agent is a multi-agent AI system that automatically transforms research papers into interactive AI agents
 
