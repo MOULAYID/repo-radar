@@ -3,7 +3,7 @@
 > **One tested GitHub repo or AI tool a day** for developers & data scientists — tested, not just listed.
 > Follow along on Facebook: **[Repo Radar](https://www.facebook.com/RepoRadarDaily)**
 
-A selective, hand-curated list of **267 open-source repositories** worth your time: AI agents, coding tools, LLM apps, data science, and the learning resources that actually hold up. Every entry was cross-checked for stars and recent activity (December 2026), and the list is deliberately picky — no deepfake tools, no pentesting kits, no piracy, no dead repos.
+A selective, hand-curated list of **268 open-source repositories** worth your time: AI agents, coding tools, LLM apps, data science, and the learning resources that actually hold up. Every entry was cross-checked for stars and recent activity (December 2026), and the list is deliberately picky — no deepfake tools, no pentesting kits, no piracy, no dead repos.
 
 ⭐ **Star this repo** so you don't lose it, and follow [Repo Radar on Facebook](https://www.facebook.com/RepoRadarDaily) for the daily tested pick with an honest verdict: what works, what doesn't, and who it's for.
 
@@ -14,7 +14,7 @@ A selective, hand-curated list of **267 open-source repositories** worth your ti
 - [LLM Apps & Chat](#llm-apps--chat) (6)
 - [Models, Inference & ML](#models-inference--ml) (14)
 - [Data Science & Analytics](#data-science--analytics) (9)
-- [Developer Tools](#developer-tools) (15)
+- [Developer Tools](#developer-tools) (16)
 - [Web & App Building](#web--app-building) (12)
 - [Self-Hosted & DevOps](#self-hosted--devops) (13)
 - [Creative: Video, Audio & Design](#creative-video-audio--design) (26)
@@ -178,6 +178,7 @@ Star counts are a snapshot from December 2026 and will drift — treat them as a
 - [coder/code-server](https://github.com/coder/code-server) ⭐ 80,100 — VS Code in the browser
 - [tw93/Pake](https://github.com/tw93/Pake) ⭐ 64,543 — Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux
 - [lightpanda-io/browser](https://github.com/lightpanda-io/browser) ⭐ 43,442 — Lightpanda: the headless browser designed for AI and automation
+- [anthropics/rattle](https://github.com/anthropics/rattle) ⭐ 20,010 — Rust-like language where functions carry requires/ensures contracts the compiler proves, down to the executable. Research preview, not production-ready
 - [libracoder/kiri](https://github.com/libracoder/kiri) ⭐ 18,277 — Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers
 - [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) ⭐ 10,104 — The fastest remote desktop. 0.5 MB native host (macOS Windows Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN
 - [PDFCraftTool/pdfcraft](https://github.com/PDFCraftTool/pdfcraft) ⭐ 10,012 — PDFCraft is a free, privacy-focused PDF toolkit that runs entirely in your browser. With 90+ professional tools, you can edit, convert, merge, split…
