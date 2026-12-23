@@ -3,14 +3,14 @@
 > **One tested GitHub repo or AI tool a day** for developers & data scientists — tested, not just listed.
 > Follow along on Facebook: **[Repo Radar](https://www.facebook.com/RepoRadarDaily)**
 
-A selective, hand-curated list of **269 open-source repositories** worth your time: AI agents, coding tools, LLM apps, data science, and the learning resources that actually hold up. Every entry was cross-checked for stars and recent activity (December 2026), and the list is deliberately picky — no deepfake tools, no pentesting kits, no piracy, no dead repos.
+A selective, hand-curated list of **270 open-source repositories** worth your time: AI agents, coding tools, LLM apps, data science, and the learning resources that actually hold up. Every entry was cross-checked for stars and recent activity (December 2026), and the list is deliberately picky — no deepfake tools, no pentesting kits, no piracy, no dead repos.
 
 ⭐ **Star this repo** so you don't lose it, and follow [Repo Radar on Facebook](https://www.facebook.com/RepoRadarDaily) for the daily tested pick with an honest verdict: what works, what doesn't, and who it's for.
 
 ## Contents
 
 - [AI Agents & Automation](#ai-agents--automation) (47)
-- [Coding Agents & Skills](#coding-agents--skills) (57)
+- [Coding Agents & Skills](#coding-agents--skills) (58)
 - [LLM Apps & Chat](#llm-apps--chat) (6)
 - [Models, Inference & ML](#models-inference--ml) (14)
 - [Data Science & Analytics](#data-science--analytics) (9)
@@ -132,6 +132,7 @@ Star counts are a snapshot from December 2026 and will drift — treat them as a
 - [vijaythecoder/awesome-claude-agents](https://github.com/vijaythecoder/awesome-claude-agents) ⭐ 4,420 — An orchestrated sub agent dev team powered by claude code
 - [giancarloerra/SocratiCode](https://github.com/giancarloerra/SocratiCode) ⭐ 3,403 — Enterprise-grade (40m+ LOC) codebase intelligence, zero-setup, local & private Plugin/Skill/Extension or MCP: hybrid semantic search, polyglot…
 - [KhazP/vibe-coding-prompt-template](https://github.com/KhazP/vibe-coding-prompt-template) ⭐ 3,307 — Templates and workflow for generating PRDs, Tech Designs, and MVP and more using LLMs for AI IDEs
+- [healthvietnam/healthvietnam.com](https://github.com/healthvietnam/healthvietnam.com) ⭐ 7 — Open clinical/nutrition `SKILL.md` skills (`skills/`), 60 browser-private clinical tools (`60/60` via zero-auth Remote MCP at `https://healthvietnam.com/mcp`), 52 specialty quizzes, public Methodology Centers, and 134,700+ Vietnam medical facilities (Zero-PHI)
 
 ## LLM Apps & Chat
 
